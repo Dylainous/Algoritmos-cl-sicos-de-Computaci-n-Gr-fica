@@ -1,0 +1,128 @@
+﻿namespace Graficación_Lineas
+{
+    partial class CohenSutherland
+    {
+        /// <summary>
+        /// Required designer variable.
+        /// </summary>
+        private System.ComponentModel.IContainer components = null;
+
+        /// <summary>
+        /// Clean up any resources being used.
+        /// </summary>
+        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing && (components != null))
+            {
+                components.Dispose();
+            }
+            base.Dispose(disposing);
+        }
+
+        #region Windows Form Designer generated code
+
+        /// <summary>
+        /// Required method for Designer support - do not modify
+        /// the contents of this method with the code editor.
+        /// </summary>
+        private void InitializeComponent()
+        {
+            groupBox1 = new GroupBox();
+            picCanvas = new PictureBox();
+            groupBox3 = new GroupBox();
+            btnAlgoritmo = new Button();
+            btnLimpiar = new Button();
+            btnGraficar = new Button();
+            groupBox1.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)picCanvas).BeginInit();
+            groupBox3.SuspendLayout();
+            SuspendLayout();
+            // 
+            // groupBox1
+            // 
+            groupBox1.Controls.Add(picCanvas);
+            groupBox1.Location = new Point(228, 12);
+            groupBox1.Name = "groupBox1";
+            groupBox1.Size = new Size(560, 426);
+            groupBox1.TabIndex = 0;
+            groupBox1.TabStop = false;
+            groupBox1.Text = "Grafico";
+            // 
+            // picCanvas
+            // 
+            picCanvas.Location = new Point(6, 26);
+            picCanvas.Name = "picCanvas";
+            picCanvas.Size = new Size(548, 394);
+            picCanvas.TabIndex = 0;
+            picCanvas.TabStop = false;
+            picCanvas.Paint += picCanvas_Paint;
+            // 
+            // groupBox3
+            // 
+            groupBox3.Controls.Add(btnAlgoritmo);
+            groupBox3.Controls.Add(btnLimpiar);
+            groupBox3.Controls.Add(btnGraficar);
+            groupBox3.Location = new Point(12, 12);
+            groupBox3.Name = "groupBox3";
+            groupBox3.Size = new Size(210, 104);
+            groupBox3.TabIndex = 3;
+            groupBox3.TabStop = false;
+            groupBox3.Text = "Acciones";
+            // 
+            // btnAlgoritmo
+            // 
+            btnAlgoritmo.Location = new Point(106, 26);
+            btnAlgoritmo.Name = "btnAlgoritmo";
+            btnAlgoritmo.Size = new Size(94, 29);
+            btnAlgoritmo.TabIndex = 2;
+            btnAlgoritmo.Text = "Algoritmo";
+            btnAlgoritmo.UseVisualStyleBackColor = true;
+            btnAlgoritmo.Click += btnAlgoritmo_Click;
+            // 
+            // btnLimpiar
+            // 
+            btnLimpiar.Location = new Point(56, 61);
+            btnLimpiar.Name = "btnLimpiar";
+            btnLimpiar.Size = new Size(94, 29);
+            btnLimpiar.TabIndex = 1;
+            btnLimpiar.Text = "Limpiar";
+            btnLimpiar.UseVisualStyleBackColor = true;
+            btnLimpiar.Click += btnLimpiar_Click;
+            // 
+            // btnGraficar
+            // 
+            btnGraficar.Location = new Point(6, 26);
+            btnGraficar.Name = "btnGraficar";
+            btnGraficar.Size = new Size(94, 29);
+            btnGraficar.TabIndex = 0;
+            btnGraficar.Text = "Graficar";
+            btnGraficar.UseVisualStyleBackColor = true;
+            btnGraficar.Click += btnGraficar_Click;
+            // 
+            // CohenSutherland
+            // 
+            AutoScaleDimensions = new SizeF(8F, 20F);
+            AutoScaleMode = AutoScaleMode.Font;
+            BackColor = Color.Silver;
+            ClientSize = new Size(800, 450);
+            Controls.Add(groupBox3);
+            Controls.Add(groupBox1);
+            Name = "CohenSutherland";
+            Text = "Cohen–Sutherland";
+            groupBox1.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)picCanvas).EndInit();
+            groupBox3.ResumeLayout(false);
+            ResumeLayout(false);
+        }
+
+        #endregion
+
+        private GroupBox groupBox1;
+        private GroupBox groupBox3;
+        private Button btnLimpiar;
+        private Button btnGraficar;
+        private PictureBox picCanvas;
+        private Button btnAlgoritmo;
+    }
+}

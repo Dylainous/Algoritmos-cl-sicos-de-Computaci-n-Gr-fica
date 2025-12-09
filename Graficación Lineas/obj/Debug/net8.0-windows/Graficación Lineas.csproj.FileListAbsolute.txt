@@ -1,0 +1,22 @@
+C:\Users\DELL\OneDrive\Documentos\Visual Studio 2022\Trabajos\Graficación Lineas\Graficación Lineas\obj\Debug\net8.0-windows\Graficación_Lineas.Circunferencia.resources
+C:\Users\DELL\OneDrive\Documentos\Visual Studio 2022\Trabajos\Graficación Lineas\Graficación Lineas\obj\Debug\net8.0-windows\Graficación_Lineas.Bresenham.resources
+C:\Users\DELL\OneDrive\Documentos\Visual Studio 2022\Trabajos\Graficación Lineas\Graficación Lineas\obj\Debug\net8.0-windows\Graficación_Lineas.MenuPrincipal.resources
+C:\Users\DELL\OneDrive\Documentos\Visual Studio 2022\Trabajos\Graficación Lineas\Graficación Lineas\obj\Debug\net8.0-windows\Graficación Lineas.csproj.GenerateResource.cache
+C:\Users\DELL\OneDrive\Documentos\Visual Studio 2022\Trabajos\Graficación Lineas\Graficación Lineas\obj\Debug\net8.0-windows\Graficación Lineas.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\OneDrive\Documentos\Visual Studio 2022\Trabajos\Graficación Lineas\Graficación Lineas\obj\Debug\net8.0-windows\Graficación Lineas.AssemblyInfoInputs.cache
+C:\Users\DELL\OneDrive\Documentos\Visual Studio 2022\Trabajos\Graficación Lineas\Graficación Lineas\obj\Debug\net8.0-windows\Graficación Lineas.AssemblyInfo.cs
+C:\Users\DELL\OneDrive\Documentos\Visual Studio 2022\Trabajos\Graficación Lineas\Graficación Lineas\obj\Debug\net8.0-windows\Graficación Lineas.csproj.CoreCompileInputs.cache
+C:\Users\DELL\OneDrive\Documentos\Visual Studio 2022\Trabajos\Graficación Lineas\Graficación Lineas\bin\Debug\net8.0-windows\Graficación Lineas.exe
+C:\Users\DELL\OneDrive\Documentos\Visual Studio 2022\Trabajos\Graficación Lineas\Graficación Lineas\bin\Debug\net8.0-windows\Graficación Lineas.deps.json
+C:\Users\DELL\OneDrive\Documentos\Visual Studio 2022\Trabajos\Graficación Lineas\Graficación Lineas\bin\Debug\net8.0-windows\Graficación Lineas.runtimeconfig.json
+C:\Users\DELL\OneDrive\Documentos\Visual Studio 2022\Trabajos\Graficación Lineas\Graficación Lineas\bin\Debug\net8.0-windows\Graficación Lineas.dll
+C:\Users\DELL\OneDrive\Documentos\Visual Studio 2022\Trabajos\Graficación Lineas\Graficación Lineas\bin\Debug\net8.0-windows\Graficación Lineas.pdb
+C:\Users\DELL\OneDrive\Documentos\Visual Studio 2022\Trabajos\Graficación Lineas\Graficación Lineas\obj\Debug\net8.0-windows\Graficación Lineas.dll
+C:\Users\DELL\OneDrive\Documentos\Visual Studio 2022\Trabajos\Graficación Lineas\Graficación Lineas\obj\Debug\net8.0-windows\refint\Graficación Lineas.dll
+C:\Users\DELL\OneDrive\Documentos\Visual Studio 2022\Trabajos\Graficación Lineas\Graficación Lineas\obj\Debug\net8.0-windows\Graficación Lineas.pdb
+C:\Users\DELL\OneDrive\Documentos\Visual Studio 2022\Trabajos\Graficación Lineas\Graficación Lineas\obj\Debug\net8.0-windows\Graficación Lineas.genruntimeconfig.cache
+C:\Users\DELL\OneDrive\Documentos\Visual Studio 2022\Trabajos\Graficación Lineas\Graficación Lineas\obj\Debug\net8.0-windows\ref\Graficación Lineas.dll
+C:\Users\DELL\OneDrive\Documentos\Visual Studio 2022\Trabajos\Graficación Lineas\Graficación Lineas\obj\Debug\net8.0-windows\Graficación_Lineas.DDA.resources
+C:\Users\DELL\OneDrive\Documentos\Visual Studio 2022\Trabajos\Graficación Lineas\Graficación Lineas\obj\Debug\net8.0-windows\Graficación_Lineas.Wu.resources
+C:\Users\DELL\OneDrive\Documentos\Visual Studio 2022\Trabajos\Graficación Lineas\Graficación Lineas\obj\Debug\net8.0-windows\Graficación_Lineas.EcExplicita.resources
+C:\Users\DELL\OneDrive\Documentos\Visual Studio 2022\Trabajos\Graficación Lineas\Graficación Lineas\obj\Debug\net8.0-windows\Graficación_Lineas.EcParametrico.resources

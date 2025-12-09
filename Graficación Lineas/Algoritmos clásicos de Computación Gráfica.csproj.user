@@ -1,0 +1,71 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="DDA.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Circunferencia.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Bresenham.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="EcExplicita.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="EcParametrico.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FloodFill.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FillScanline.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="BoundaryFill.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="CohenSutherland.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="LiangBarskyPoligono.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="WeilerAtherton.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="SutherlandHogman.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="NichollLee.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="LiangBarsky.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Incremental.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="MenuRPoligonos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="MenuRLineas.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="MenuRelleno.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="MenuCirculos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Principal.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Wu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="MenuLineas.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>
