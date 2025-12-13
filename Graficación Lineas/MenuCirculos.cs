@@ -35,17 +35,17 @@ namespace Graficación_Lineas
         }
         private void circunferenciaToolStripMenuItem_Click(object sender, EventArgs e)
         {
-            AbrirFormularioHijo(new Circunferencia());
+            AbrirFormularioHijo(new PuntoMedio());
         }
 
         private void ecuaciónParamétricaToolStripMenuItem_Click(object sender, EventArgs e)
         {
-            AbrirFormularioHijo(new EcParametrico());
+            AbrirFormularioHijo(new CircleDDA());
         }
 
         private void ecuaciónExplícitaToolStripMenuItem_Click(object sender, EventArgs e)
         {
-            AbrirFormularioHijo(new EcExplicita());
+            AbrirFormularioHijo(new CircunferenciaExplicita());
         }
     }
 }

@@ -117,4 +117,14 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
+  <data name="richTextBox1.Text" xml:space="preserve">
+    <value>Rellena una región delimitada por un color de frontera específico.
+
+Funcionamiento interno:
+- Requiere un color de borde que delimita la figura (boundary color).
+- Comienza desde un punto interno y pinta mientras el píxel actual no sea el color de borde ni el de relleno.
+- Llama recursivamente o por pila a los vecinos (4 u 8 direcciones).
+- Avanza hasta que alcanza todas las fronteras cerradas.
+- Es ideal cuando la región tiene un borde bien definido, pero también puede consumir mucha memoria recursiva.</value>
+  </data>
 </root>

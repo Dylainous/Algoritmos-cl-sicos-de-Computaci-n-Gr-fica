@@ -100,20 +100,14 @@ namespace Graficación_Lineas
 
         private void btnLimpiar_Click(object sender, EventArgs e)
         {
-            // Detener animación si está corriendo
             floodTimer.Stop();
-
-            // Reiniciar la matriz
             Array.Clear(grid, 0, grid.Length);
 
-            // Reiniciar selección de celda
+
             celdaSeleccionadaX = -1;
             celdaSeleccionadaY = -1;
 
-            // Limpiar los pasos del floodfill
             pasosFlood.Clear();
-
-            // Redibujar
             picCanvas.Invalidate();
         }
 

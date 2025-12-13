@@ -25,7 +25,7 @@ namespace Graficación_Lineas
                 return;
 
             await alg.DibujarLineaPasoAPaso(picCanvas, x1, y1, x2, y2);
-           
+
         }
 
         private void btnLimpiar_Click(object sender, EventArgs e)
@@ -86,5 +86,7 @@ namespace Graficación_Lineas
 
             return true;
         }
+
+       
     }
 }

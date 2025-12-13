@@ -117,4 +117,14 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
+  <data name="richTextBox1.Text" xml:space="preserve">
+    <value>Recorta polígonos complejos, incluyendo cóncavos y con agujeros, generando uno o varios polígonos resultado.
+
+Funcionamiento interno:
+- Distingue entre bordes del sujeto y bordes de la ventana mediante listas enlazadas de puntos.
+- Calcula todas las intersecciones entre el polígono y la ventana.
+- Integra los vértices originales y los puntos de intersección en una estructura ordenada.
+- Luego, dependiendo del tipo de recorte (intersección o diferencia), sigue rutas específicas entre bordes internos y externos.
+- Puede generar múltiples polígonos de salida, ideal para figuras complejas y con formas no convexas.</value>
+  </data>
 </root>

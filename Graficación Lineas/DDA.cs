@@ -39,7 +39,7 @@ namespace Graficación_Lineas
 
         }
 
-        private void btnGraficar_Click(object sender, EventArgs e)
+        private async void btnGraficar_Click(object sender, EventArgs e)
         {
             if (!ValidarEntradas(out int x1, out int y1, out int x2, out int y2))
                 return;
@@ -61,6 +61,7 @@ namespace Graficación_Lineas
             int totalCeldasY = picCanvas.Height / pixelSize;
             int origenPantallaY = (totalCeldasY - 1) * pixelSize;
 
+            // Origen en rojo
             g.FillRectangle(
                 Brushes.Red,
                 0 * pixelSize,
@@ -69,7 +70,10 @@ namespace Graficación_Lineas
                 pixelSize
             );
 
-            // Dibujar la línea pixel a pixel
+            picCanvas.Image = bmp;   // Mostrar base (cuadrícula + origen)
+            picCanvas.Refresh();
+
+            // 🔹 Dibujar la línea pixel a pixel, con pausa
             foreach (Point p in linea)
             {
                 int yInvertida = (picCanvas.Height / pixelSize - 1 - p.Y) * pixelSize;
@@ -82,9 +86,11 @@ namespace Graficación_Lineas
                     pixelSize
                 );
 
+                picCanvas.Refresh();     // Actualizar dibujo
+                await Task.Delay(1000);    // ⏱ velocidad del paso a paso (ajustable)
             }
 
-            picCanvas.Image = bmp;      
+            g.Dispose();
         }
 
         private void btnLimpiar_Click(object sender, EventArgs e)
@@ -94,7 +100,7 @@ namespace Graficación_Lineas
                 picCanvas.Image.Dispose();
                 picCanvas.Image = null;
             }
-     
+
             textBoxX1.Clear();
             textBoxY1.Clear();
             textBoxX2.Clear();
@@ -145,5 +151,7 @@ namespace Graficación_Lineas
 
             return true;
         }
+
+        
     }
 }

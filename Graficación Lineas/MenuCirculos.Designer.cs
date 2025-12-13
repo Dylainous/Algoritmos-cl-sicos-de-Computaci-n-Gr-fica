@@ -48,15 +48,15 @@
             // circunferenciaToolStripMenuItem
             // 
             circunferenciaToolStripMenuItem.Name = "circunferenciaToolStripMenuItem";
-            circunferenciaToolStripMenuItem.Size = new Size(117, 24);
-            circunferenciaToolStripMenuItem.Text = "Circunferencia";
+            circunferenciaToolStripMenuItem.Size = new Size(108, 24);
+            circunferenciaToolStripMenuItem.Text = "Punto Medio";
             circunferenciaToolStripMenuItem.Click += circunferenciaToolStripMenuItem_Click;
             // 
             // ecuaciónParamétricaToolStripMenuItem
             // 
             ecuaciónParamétricaToolStripMenuItem.Name = "ecuaciónParamétricaToolStripMenuItem";
-            ecuaciónParamétricaToolStripMenuItem.Size = new Size(164, 24);
-            ecuaciónParamétricaToolStripMenuItem.Text = "Ecuación Paramétrica";
+            ecuaciónParamétricaToolStripMenuItem.Size = new Size(96, 24);
+            ecuaciónParamétricaToolStripMenuItem.Text = "Circle DDA";
             ecuaciónParamétricaToolStripMenuItem.Click += ecuaciónParamétricaToolStripMenuItem_Click;
             // 
             // ecuaciónExplícitaToolStripMenuItem

@@ -117,4 +117,12 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
+  <data name="richTextBox1.Text" xml:space="preserve">
+    <value>Bresenham permite dibujar líneas rectas de forma eficiente usando únicamente operaciones enteras, evitando el uso de números decimales.
+
+Funcionamiento interno:
+- Evalúa un parámetro de decisión que indica cuál de los dos posibles píxeles es el más cercano a la línea ideal.
+- Solo usa sumas y restas, lo que lo convierte en un algoritmo rápido y muy usado en hardware y sistemas embebidos.
+- Su resultado es una línea con muy buen aspecto y sin acumulación de error.</value>
+  </data>
 </root>

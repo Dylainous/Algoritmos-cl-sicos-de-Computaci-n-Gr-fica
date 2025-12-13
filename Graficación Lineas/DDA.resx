@@ -117,4 +117,12 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
+  <data name="richTextBox1.Text" xml:space="preserve">
+    <value>El algoritmo DDA traza una línea calculando incrementos pequeños y constantes en los ejes X y Y. Es uno de los métodos más simples para rasterizar líneas.
+Funcionamiento interno:
+- Determina el número de pasos a partir del mayor valor entre Δx y Δy.
+- En cada paso incrementa X y Y por una fracción constante.
+- Los puntos generados pueden incluir valores decimales, por lo que requieren redondeo.
+- Produce líneas suaves pero con posible acumulación de error debido a la aritmética en punto flotante.</value>
+  </data>
 </root>

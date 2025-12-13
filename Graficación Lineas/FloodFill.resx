@@ -117,4 +117,14 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
+  <data name="richTextBox1.Text" xml:space="preserve">
+    <value>Rellena una región conectada reemplazando todos los píxeles que compartan un mismo color inicial.
+
+Funcionamiento interno:
+- Ubica un punto semilla dentro de la figura.
+- Compara el color del píxel actual con el color objetivo a reemplazar.
+- Si coincide, pinta el píxel y llama recursivamente (o mediante pila/cola) a los vecinos en 4 u 8 direcciones.
+- Continúa hasta que toda la región con el color original haya sido rellenada.
+- Es fácil de implementar, pero puede usar mucha recursión si la figura es grande.</value>
+  </data>
 </root>

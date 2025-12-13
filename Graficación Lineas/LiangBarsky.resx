@@ -117,4 +117,14 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
+  <data name="richTextBox1.Text" xml:space="preserve">
+    <value>Recorta líneas de forma eficiente usando una formulación paramétrica que reduce cálculos innecesarios.
+
+Funcionamiento interno:
+- Representa la línea con la ecuación paramétrica: P(t) = P₀ + t(P₁ − P₀)
+- Para cada borde de recorte calcula valores de t que definen los posibles puntos de entrada y salida de la ventana.
+- Ajusta los parámetros tmin y tmax para determinar qué porción de la línea queda dentro.
+- Evita cálculos repetidos y operaciones costosas.
+- Es más eficiente que Cohen–Sutherland, especialmente para muchas líneas consecutivas.</value>
+  </data>
 </root>

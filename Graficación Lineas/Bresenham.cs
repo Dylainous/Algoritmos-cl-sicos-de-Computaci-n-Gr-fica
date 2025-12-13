@@ -19,22 +19,7 @@ namespace Graficación_Lineas
             InitializeComponent();
         }
 
-        private void Form2_Load(object sender, EventArgs e)
-        {
-
-        }
-
-        private void label1_Click(object sender, EventArgs e)
-        {
-
-        }
-
-        private void label3_Click(object sender, EventArgs e)
-        {
-
-        }
-
-        private void btnGraficar_Click(object sender, EventArgs e)
+        private async void btnGraficar_Click(object sender, EventArgs e)
         {
             if (!ValidarEntradas(out int x1, out int y1, out int x2, out int y2))
                 return;
@@ -44,11 +29,13 @@ namespace Graficación_Lineas
             Bitmap bmp = new Bitmap(picCanvas.Width, picCanvas.Height);
             Graphics g = Graphics.FromImage(bmp);
 
+            g.Clear(Color.White);
             DibujarCuadricula(g);
 
             int totalCeldasY = picCanvas.Height / pixelSize;
             int origenPantallaY = (totalCeldasY - 1) * pixelSize;
 
+            // Dibujar origen en rojo
             g.FillRectangle(
                 Brushes.Red,
                 0 * pixelSize,
@@ -57,16 +44,22 @@ namespace Graficación_Lineas
                 pixelSize
             );
 
+            picCanvas.Image = bmp;
+            picCanvas.Refresh();
+
+            // 🔹 Animación pixel por pixel
             foreach (var p in puntos)
             {
                 int px = p.X * pixelSize;
-
                 int py = ((picCanvas.Height / pixelSize) - 1 - p.Y) * pixelSize;
 
                 g.FillRectangle(Brushes.Blue, px, py, pixelSize, pixelSize);
+
+                picCanvas.Refresh();        // Actualizar imagen
+                await Task.Delay(1000);       // ⏱ Ajusta la velocidad (20 rápido, 150 lento)
             }
 
-            picCanvas.Image = bmp;
+            g.Dispose();
         }
 
         private void btnLimpiar_Click(object sender, EventArgs e)

@@ -28,6 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(DDA));
             groupBox1 = new GroupBox();
             textBoxY2 = new TextBox();
             textBoxY1 = new TextBox();
@@ -42,6 +43,7 @@
             groupBox3 = new GroupBox();
             btnLimpiar = new Button();
             btnGraficar = new Button();
+            richTextBox1 = new RichTextBox();
             groupBox1.SuspendLayout();
             groupBox2.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)picCanvas).BeginInit();
@@ -58,7 +60,7 @@
             groupBox1.Controls.Add(textBoxX1);
             groupBox1.Controls.Add(label2);
             groupBox1.Controls.Add(label1);
-            groupBox1.Location = new Point(12, 12);
+            groupBox1.Location = new Point(18, 233);
             groupBox1.Name = "groupBox1";
             groupBox1.Size = new Size(296, 124);
             groupBox1.TabIndex = 0;
@@ -157,7 +159,7 @@
             // 
             groupBox3.Controls.Add(btnLimpiar);
             groupBox3.Controls.Add(btnGraficar);
-            groupBox3.Location = new Point(12, 142);
+            groupBox3.Location = new Point(18, 363);
             groupBox3.Name = "groupBox3";
             groupBox3.Size = new Size(296, 69);
             groupBox3.TabIndex = 2;
@@ -184,12 +186,22 @@
             btnGraficar.UseVisualStyleBackColor = true;
             btnGraficar.Click += btnGraficar_Click;
             // 
+            // richTextBox1
+            // 
+            richTextBox1.Location = new Point(8, 12);
+            richTextBox1.Name = "richTextBox1";
+            richTextBox1.ReadOnly = true;
+            richTextBox1.Size = new Size(306, 215);
+            richTextBox1.TabIndex = 3;
+            richTextBox1.Text = resources.GetString("richTextBox1.Text");
+            // 
             // DDA
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.Silver;
             ClientSize = new Size(800, 450);
+            Controls.Add(richTextBox1);
             Controls.Add(groupBox3);
             Controls.Add(groupBox2);
             Controls.Add(groupBox1);
@@ -219,5 +231,6 @@
         private GroupBox groupBox3;
         private Button btnLimpiar;
         private Button btnGraficar;
+        private RichTextBox richTextBox1;
     }
 }

@@ -117,4 +117,14 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
+  <data name="richTextBox1.Text" xml:space="preserve">
+    <value>Optimiza el recorte de líneas evitando cálculos de intersección innecesarios mediante clasificación geométrica precisa.
+
+Funcionamiento interno:
+- No usa outcodes ni la ecuación paramétrica.
+- Clasifica la línea según la posición inicial del punto respecto a la ventana de recorte.
+- Determina directamente cuál borde puede ser intersectado, reduciendo el número de pruebas.
+- Evita subdivisiones y el número de comparaciones es menor que en Cohen–Sutherland.
+- Es muy rápido para aplicaciones en tiempo real donde el rendimiento es crítico.</value>
+  </data>
 </root>

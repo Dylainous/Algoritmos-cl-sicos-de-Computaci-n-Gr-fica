@@ -117,4 +117,14 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
+  <data name="richTextBox1.Text" xml:space="preserve">
+    <value>Este algoritmo tambien llamado "Midpoint Circle Algorithm" genera una circunferencia usando únicamente operaciones enteras, aprovechando la simetría de 8 octantes.
+
+Funcionamiento interno:
+- Comienza en el punto superior (0, r).
+- Usa un parámetro de decisión que determina si el siguiente punto avanza horizontalmente o en diagonal.
+- Calcula cada nuevo punto mediante sumas y restas, sin operaciones en coma flotante.
+- Dibuja los puntos reflejados en los 8 octantes para formar la circunferencia completa.
+- Es eficiente y muy usado en gráficos de bajo nivel.</value>
+  </data>
 </root>

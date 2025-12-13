@@ -101,20 +101,13 @@ namespace Graficación_Lineas
 
         private void btnLimpiar_Click(object sender, EventArgs e)
         {
-            // Detener animación si está corriendo
             floodTimer.Stop();
-
-            // Reiniciar la matriz
             Array.Clear(grid, 0, grid.Length);
 
-            // Reiniciar selección de celda
             celdaSeleccionadaX = -1;
             celdaSeleccionadaY = -1;
 
-            // Limpiar los pasos del floodfill
             pasosFlood.Clear();
-
-            // Redibujar
             picCanvas.Invalidate();
         }
 
@@ -146,14 +139,11 @@ namespace Graficación_Lineas
                 return;
             }
 
-            // Tomamos el primer paso
             Point p = pasosFlood[0];
             pasosFlood.RemoveAt(0);
 
-            // Pinta esa celda
             grid[p.Y, p.X] = 2;
 
-            // Se vuelve a dibujar
             picCanvas.Invalidate();
         }
     }

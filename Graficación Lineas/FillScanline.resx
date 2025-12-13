@@ -117,4 +117,14 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
+  <data name="richTextBox1.Text" xml:space="preserve">
+    <value>Rellena polígonos de forma eficiente procesando la figura línea por línea (scanlines), muy usado en gráficos profesionales.
+
+Funcionamiento interno:
+- Analiza cada línea horizontal (scanline) del área del polígono.
+- Calcula los puntos donde cada scanline intersecta el borde del polígono.
+- Ordena los puntos de intersección y rellena los segmentos alternando entre “dentro” y “fuera”.
+- Evita recursión y es muy eficiente para polígonos grandes.
+- Produce rellenos limpios y estables, incluso en figuras complejas.</value>
+  </data>
 </root>

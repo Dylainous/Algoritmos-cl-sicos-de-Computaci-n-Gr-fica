@@ -1,6 +1,6 @@
 ﻿namespace Graficación_Lineas
 {
-    partial class Circunferencia
+    partial class CircleDDA
     {
         /// <summary>
         /// Required designer variable.
@@ -28,6 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(CircleDDA));
             groupBox1 = new GroupBox();
             textBoxRadio = new TextBox();
             textBoxY = new TextBox();
@@ -40,6 +41,7 @@
             btnDibujar = new Button();
             groupBox3 = new GroupBox();
             picCanvas = new PictureBox();
+            richTextBox1 = new RichTextBox();
             groupBox1.SuspendLayout();
             groupBox2.SuspendLayout();
             groupBox3.SuspendLayout();
@@ -54,9 +56,9 @@
             groupBox1.Controls.Add(label3);
             groupBox1.Controls.Add(label2);
             groupBox1.Controls.Add(label1);
-            groupBox1.Location = new Point(12, 12);
+            groupBox1.Location = new Point(12, 220);
             groupBox1.Name = "groupBox1";
-            groupBox1.Size = new Size(216, 130);
+            groupBox1.Size = new Size(232, 130);
             groupBox1.TabIndex = 0;
             groupBox1.TabStop = false;
             groupBox1.Text = "Datos";
@@ -67,6 +69,7 @@
             textBoxRadio.Name = "textBoxRadio";
             textBoxRadio.Size = new Size(125, 27);
             textBoxRadio.TabIndex = 5;
+            textBoxRadio.TextChanged += textBoxRadio_TextChanged;
             // 
             // textBoxY
             // 
@@ -99,7 +102,6 @@
             label2.Size = new Size(66, 20);
             label2.TabIndex = 1;
             label2.Text = "Centro X";
-            label2.Click += label2_Click;
             // 
             // label1
             // 
@@ -114,7 +116,7 @@
             // 
             groupBox2.Controls.Add(btnLimpiar);
             groupBox2.Controls.Add(btnDibujar);
-            groupBox2.Location = new Point(12, 148);
+            groupBox2.Location = new Point(12, 356);
             groupBox2.Name = "groupBox2";
             groupBox2.Size = new Size(232, 76);
             groupBox2.TabIndex = 1;
@@ -158,18 +160,29 @@
             picCanvas.Size = new Size(497, 391);
             picCanvas.TabIndex = 0;
             picCanvas.TabStop = false;
+            picCanvas.MouseClick += picCanvas_MouseClick;
             // 
-            // Circunferencia
+            // richTextBox1
+            // 
+            richTextBox1.Location = new Point(12, 12);
+            richTextBox1.Name = "richTextBox1";
+            richTextBox1.ReadOnly = true;
+            richTextBox1.Size = new Size(232, 202);
+            richTextBox1.TabIndex = 3;
+            richTextBox1.Text = resources.GetString("richTextBox1.Text");
+            // 
+            // CircleDDA
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.Silver;
             ClientSize = new Size(800, 450);
+            Controls.Add(richTextBox1);
             Controls.Add(groupBox3);
             Controls.Add(groupBox2);
             Controls.Add(groupBox1);
-            Name = "Circunferencia";
-            Text = "Circunferencia";
+            Name = "CircleDDA";
+            Text = "Algoritmo CircleDDA";
             groupBox1.ResumeLayout(false);
             groupBox1.PerformLayout();
             groupBox2.ResumeLayout(false);
@@ -192,5 +205,6 @@
         private Button btnDibujar;
         private GroupBox groupBox3;
         private PictureBox picCanvas;
+        private RichTextBox richTextBox1;
     }
 }

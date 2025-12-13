@@ -117,4 +117,14 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
+  <data name="richTextBox1.Text" xml:space="preserve">
+    <value>Dibuja una circunferencia calculando explícitamente los valores de Y para cada X usando la ecuación algebraica del círculo.
+
+Funcionamiento interno:
+- Usa la ecuación: y = ± √(r² − x²)
+- Para cada X desde −r hasta r, calcula los valores positivos y negativos de Y.
+- Solo dibuja puntos del primer y segundo cuadrante, reflejándolos para formar la circunferencia completa.
+- Es intuitivo y directo, pero poco eficiente por el uso de raíces cuadradas.
+- Puede producir discontinuidades para radios grandes.</value>
+  </data>
 </root>

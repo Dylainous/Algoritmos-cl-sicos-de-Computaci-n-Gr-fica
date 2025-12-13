@@ -22,12 +22,7 @@ namespace Graficación_Lineas
             picCanvas.Image = lienzo;
         }
 
-        private void label1_Click(object sender, EventArgs e)
-        {
-
-        }
-
-        private void btnGraficar_Click(object sender, EventArgs e)
+        private async void btnGraficar_Click(object sender, EventArgs e)
         {
             if (!ValidarEntradas(out int x1, out int y1, out int x2, out int y2))
                 return;
@@ -39,9 +34,10 @@ namespace Graficación_Lineas
             foreach (var p in lista)
             {
                 DibujarPixel(p.X, p.Y, p.Intensidad);
-            }
 
-            picCanvas.Refresh();
+                picCanvas.Refresh();          // actualizar dibujo
+                await Task.Delay(60);         // ⏱ velocidad del paso a paso
+            }
         }
 
         private void btnLimpiar_Click(object sender, EventArgs e)
@@ -69,6 +65,8 @@ namespace Graficación_Lineas
         {
             if (x < 0 || y < 0) return;
             if (x * pixel >= lienzo.Width || y * pixel >= lienzo.Height) return;
+
+            int yInvertida = ((lienzo.Height / pixel) - 1 - y);
 
             int alpha = (int)(intensidad * 255);
             Color color = Color.FromArgb(alpha, 0, 0, 0);

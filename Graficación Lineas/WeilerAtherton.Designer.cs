@@ -28,12 +28,14 @@
         /// </summary>
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(WeilerAtherton));
             groupBox1 = new GroupBox();
             picCanvas = new PictureBox();
             groupBox3 = new GroupBox();
             btnAlgoritmo = new Button();
             btnLimpiar = new Button();
             btnGraficar = new Button();
+            richTextBox1 = new RichTextBox();
             groupBox1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)picCanvas).BeginInit();
             groupBox3.SuspendLayout();
@@ -63,7 +65,7 @@
             groupBox3.Controls.Add(btnAlgoritmo);
             groupBox3.Controls.Add(btnLimpiar);
             groupBox3.Controls.Add(btnGraficar);
-            groupBox3.Location = new Point(12, 12);
+            groupBox3.Location = new Point(12, 328);
             groupBox3.Name = "groupBox3";
             groupBox3.Size = new Size(210, 104);
             groupBox3.TabIndex = 3;
@@ -100,12 +102,22 @@
             btnGraficar.UseVisualStyleBackColor = true;
             btnGraficar.Click += btnGraficar_Click;
             // 
+            // richTextBox1
+            // 
+            richTextBox1.Location = new Point(12, 12);
+            richTextBox1.Name = "richTextBox1";
+            richTextBox1.ReadOnly = true;
+            richTextBox1.Size = new Size(210, 310);
+            richTextBox1.TabIndex = 4;
+            richTextBox1.Text = resources.GetString("richTextBox1.Text");
+            // 
             // WeilerAtherton
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.Silver;
             ClientSize = new Size(800, 450);
+            Controls.Add(richTextBox1);
             Controls.Add(groupBox3);
             Controls.Add(groupBox1);
             Name = "WeilerAtherton";
@@ -124,5 +136,6 @@
         private Button btnGraficar;
         private PictureBox picCanvas;
         private Button btnAlgoritmo;
+        private RichTextBox richTextBox1;
     }
 }

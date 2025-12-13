@@ -38,7 +38,7 @@ namespace Graficación_Lineas
                 {
                     LlenaCelda(g, x1, y, Brushes.Blue);
                     canvas.Refresh();
-                    await Task.Delay(60);
+                    await Task.Delay(1000);
                 }
 
                 return;

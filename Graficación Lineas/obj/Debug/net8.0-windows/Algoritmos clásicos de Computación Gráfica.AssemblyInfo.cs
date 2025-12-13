@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Algoritmos clásicos de Computación Gráfica")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e2f3b0fd73d8b4e2453f6acbc7f48121324fe232")]
 [assembly: System.Reflection.AssemblyProductAttribute("Algoritmos clásicos de Computación Gráfica")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Algoritmos clásicos de Computación Gráfica")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

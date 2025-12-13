@@ -117,4 +117,14 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
+  <data name="richTextBox1.Text" xml:space="preserve">
+    <value>Recortar polígonos utilizando la formulación paramétrica del algoritmo Liang–Barsky, aplicando recorte por cada arista del polígono.
+
+Funcionamiento interno:
+- Trata cada arista del polígono como un segmento de línea y le aplica la ecuación paramétrica: P(t) = P₀ + t(P₁ − P₀)
+- Para cada borde de la ventana obtiene los valores t que definen entrada y salida.
+- Si el segmento queda dentro, se agrega al nuevo polígono; si queda fuera, se descarta.
+- Repite el proceso para todas las aristas del polígono.
+- Genera un polígono recortado eficiente, aunque se comporta mejor con polígonos convexos.</value>
+  </data>
 </root>

@@ -4,16 +4,16 @@
     <Compile Update="DDA.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Update="Circunferencia.cs">
+    <Compile Update="PuntoMedio.cs">
       <SubType>Form</SubType>
     </Compile>
     <Compile Update="Bresenham.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Update="EcExplicita.cs">
+    <Compile Update="CircunferenciaExplicita.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Update="EcParametrico.cs">
+    <Compile Update="CircleDDA.cs">
       <SubType>Form</SubType>
     </Compile>
     <Compile Update="FloodFill.cs">

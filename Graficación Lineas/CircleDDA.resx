@@ -117,4 +117,15 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
+  <data name="richTextBox1.Text" xml:space="preserve">
+    <value>Su propósito es generar una circunferencia utilizando incrementos pequeños y constantes, similar al método DDA para líneas pero aplicado a coordenadas circulares.
+
+Funcionamiento interno:
+- Divide el ángulo completo (0 a 2π) en pequeños pasos incrementales.
+- Usa funciones trigonométricas (cos, sin) para calcular cada punto de la circunferencia.
+- Los cálculos producen coordenadas decimales, por lo que se realiza redondeo.
+- Produce circunferencias suaves pero es más costoso por el uso de trigonometría.
+- Es simple de entender y útil en entornos educativos.
+</value>
+  </data>
 </root>

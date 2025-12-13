@@ -117,4 +117,12 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
+  <data name="richTextBox1.Text" xml:space="preserve">
+    <value>El algoritmo de Wu genera líneas antialiasing, es decir, líneas suaves que reducen el efecto de “dientes de sierra”.
+
+Funcionamiento interno:
+- Utiliza interpolación para determinar el grado de intensidad (opacidad) con que debe pintarse cada píxel.
+- Para cada X (o Y), calcula dos píxeles verticales u horizontales que rodean la línea ideal y ajusta su brillo según la distancia de la línea real.
+- Logra suavizado visual, ideal para gráficos modernos.</value>
+  </data>
 </root>

@@ -4,10 +4,7 @@ C:\Users\DELL\OneDrive\Documentos\Visual Studio 2022\Trabajos\Graficación Linea
 C:\Users\DELL\OneDrive\Documentos\Visual Studio 2022\Trabajos\Graficación Lineas\Graficación Lineas\bin\Debug\net8.0-windows\Algoritmos clásicos de Computación Gráfica.dll
 C:\Users\DELL\OneDrive\Documentos\Visual Studio 2022\Trabajos\Graficación Lineas\Graficación Lineas\bin\Debug\net8.0-windows\Algoritmos clásicos de Computación Gráfica.pdb
 C:\Users\DELL\OneDrive\Documentos\Visual Studio 2022\Trabajos\Graficación Lineas\Graficación Lineas\obj\Debug\net8.0-windows\Graficación_Lineas.Bresenham.resources
-C:\Users\DELL\OneDrive\Documentos\Visual Studio 2022\Trabajos\Graficación Lineas\Graficación Lineas\obj\Debug\net8.0-windows\Graficación_Lineas.Circunferencia.resources
 C:\Users\DELL\OneDrive\Documentos\Visual Studio 2022\Trabajos\Graficación Lineas\Graficación Lineas\obj\Debug\net8.0-windows\Graficación_Lineas.DDA.resources
-C:\Users\DELL\OneDrive\Documentos\Visual Studio 2022\Trabajos\Graficación Lineas\Graficación Lineas\obj\Debug\net8.0-windows\Graficación_Lineas.EcExplicita.resources
-C:\Users\DELL\OneDrive\Documentos\Visual Studio 2022\Trabajos\Graficación Lineas\Graficación Lineas\obj\Debug\net8.0-windows\Graficación_Lineas.EcParametrico.resources
 C:\Users\DELL\OneDrive\Documentos\Visual Studio 2022\Trabajos\Graficación Lineas\Graficación Lineas\obj\Debug\net8.0-windows\Graficación_Lineas.Wu.resources
 C:\Users\DELL\OneDrive\Documentos\Visual Studio 2022\Trabajos\Graficación Lineas\Graficación Lineas\obj\Debug\net8.0-windows\Algoritmos clásicos de Computación Gráfica.csproj.GenerateResource.cache
 C:\Users\DELL\OneDrive\Documentos\Visual Studio 2022\Trabajos\Graficación Lineas\Graficación Lineas\obj\Debug\net8.0-windows\Algoritmos clásicos de Computación Gráfica.GeneratedMSBuildEditorConfig.editorconfig
@@ -36,3 +33,7 @@ C:\Users\DELL\OneDrive\Documentos\Visual Studio 2022\Trabajos\Graficación Linea
 C:\Users\DELL\OneDrive\Documentos\Visual Studio 2022\Trabajos\Graficación Lineas\Graficación Lineas\obj\Debug\net8.0-windows\Graficación_Lineas.SutherlandHogman.resources
 C:\Users\DELL\OneDrive\Documentos\Visual Studio 2022\Trabajos\Graficación Lineas\Graficación Lineas\obj\Debug\net8.0-windows\Graficación_Lineas.LiangBarskyPoligono.resources
 C:\Users\DELL\OneDrive\Documentos\Visual Studio 2022\Trabajos\Graficación Lineas\Graficación Lineas\obj\Debug\net8.0-windows\Graficación_Lineas.WeilerAtherton.resources
+C:\Users\DELL\OneDrive\Documentos\Visual Studio 2022\Trabajos\Graficación Lineas\Graficación Lineas\obj\Debug\net8.0-windows\Algoritmos clásicos de Computación Gráfica.sourcelink.json
+C:\Users\DELL\OneDrive\Documentos\Visual Studio 2022\Trabajos\Graficación Lineas\Graficación Lineas\obj\Debug\net8.0-windows\Graficación_Lineas.CircleDDA.resources
+C:\Users\DELL\OneDrive\Documentos\Visual Studio 2022\Trabajos\Graficación Lineas\Graficación Lineas\obj\Debug\net8.0-windows\Graficación_Lineas.CircunferenciaExplicita.resources
+C:\Users\DELL\OneDrive\Documentos\Visual Studio 2022\Trabajos\Graficación Lineas\Graficación Lineas\obj\Debug\net8.0-windows\Graficación_Lineas.PuntoMedio.resources

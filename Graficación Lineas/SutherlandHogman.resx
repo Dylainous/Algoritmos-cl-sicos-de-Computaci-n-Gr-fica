@@ -117,4 +117,14 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
+  <data name="richTextBox1.Text" xml:space="preserve">
+    <value>Recorta polígonos convexos pasando el polígono original por cada borde de la ventana de recorte para obtener un nuevo polígono final.
+
+Funcionamiento interno:
+- El polígono se procesa borde por borde de la ventana (izquierdo, derecho, superior e inferior).
+- Para cada lado, se genera un nuevo conjunto de vértices dependiendo de si cada vértice y cada segmento están dentro o fuera.
+- Se usan cuatro casos: entrada–entrada, entrada–salida, salida–entrada y salida–salida.
+- Después de procesar los 4 bordes se obtiene el polígono recortado.
+- Es muy eficiente para polígonos convexos, pero no maneja bien polígonos cóncavos con huecos.</value>
+  </data>
 </root>

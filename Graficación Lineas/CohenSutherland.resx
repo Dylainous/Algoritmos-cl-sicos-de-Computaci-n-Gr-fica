@@ -117,4 +117,19 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
+  <data name="richTextBox1.Text" xml:space="preserve">
+    <value>Determina qué partes de una línea se encuentran dentro de una ventana de recorte, usando códigos de región para simplificar cálculos.
+
+Funcionamiento interno:
+- Divide el espacio en 9 regiones y asigna a cada extremo de la línea un código binario (outcode).
+- Usa operaciones lógicas AND/OR para decidir si:
+      - La línea está completamente dentro,
+      - Completamente fuera, o
+      - Necesita recorte.
+- Si el outcode indica intersección con algún borde, calcula el punto exacto y actualiza el extremo.
+
+Repite hasta aceptar o rechazar la línea.
+
+Es simple, rápido y muy usado en sistemas clásicos.</value>
+  </data>
 </root>
